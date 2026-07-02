@@ -1,0 +1,17 @@
+# Data & results (usually large / private — keep out of git)
+data/
+preprocessed/
+busi/
+models/
+results/
+*.pth
+*.zip
+kaggle.json
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
